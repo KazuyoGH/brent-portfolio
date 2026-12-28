@@ -70,7 +70,7 @@ function createProjectCardHTML(project) {
     return `
         <a href="projects/template.html?slug=${project.slug}" class="project-card">
             <div class="project-image-wrap">
-                <img src="${project.thumbnail}" alt="${project.title}">
+                <img src="${project.thumbnail}" alt="${project.title}" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <h3 class="project-card-title">${project.title}</h3>

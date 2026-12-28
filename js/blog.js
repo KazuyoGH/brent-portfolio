@@ -23,7 +23,7 @@ async function loadBlogPosts() {
                 </div>
                 <div class="blog-card-image">
                     ${post.thumbnail
-                        ? `<img src="${escapeHTML(post.thumbnail)}" alt="${escapeHTML(post.title)}">`
+                        ? `<img src="${escapeHTML(post.thumbnail)}" alt="${escapeHTML(post.title)}" loading="lazy" decoding="async">`
                         : ''}
                 </div>
             </a>
