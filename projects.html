@@ -5,7 +5,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects — Brent Feir</title>
+    <title>Projects — Brent Feir, Visual & Brand Designer in Dubai</title>
+    <meta name="description" content="Selected branding, graphic design and marketing projects by Brent Feir, a visual and brand designer based in Dubai, UAE.">
+    <meta name="author" content="Brent Feir">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://brentfeir.com/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Brent Feir">
+    <meta property="og:title" content="Projects — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta property="og:description" content="Selected branding, graphic design and marketing projects by Brent Feir, a visual and brand designer based in Dubai, UAE.">
+    <meta property="og:url" content="https://brentfeir.com/projects.html">
+    <meta property="og:image" content="https://brentfeir.com/images/about.webp">
+    <meta property="og:image:alt" content="Portrait of Brent Feir">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projects — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta name="twitter:description" content="Selected branding, graphic design and marketing projects by Brent Feir, a visual and brand designer based in Dubai, UAE.">
+    <meta name="twitter:image" content="https://brentfeir.com/images/about.webp">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Karma:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
@@ -19,25 +34,39 @@
     <header class="site-header">
         <nav class="nav-left">
             <a href="index.html">home</a>
-            <a href="projects.html" class="active">projects</a>
+            <a href="projects.html" class="active" aria-current="page">projects</a>
             <a href="blog.html">blog</a>
         </nav>
 
         <div class="site-logo-icon">
             <a href="index.html">
-                <img src="icons/logo-icon.svg" alt="Logo" class="nav-icon-img">
+                <img src="icons/logo-icon.svg" alt="Brent Feir logo" width="24" height="24" class="nav-icon-img">
             </a>
         </div>
 
         <div class="nav-right">
             <a href="contact.html" class="pill-btn">lets connect</a>
         </div>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <img src="icons/hamburger.svg" alt="" width="32" height="32" class="hamburger-icon" id="hamburgerIcon">
+        </button>
     </header>
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav" aria-label="Mobile">
+            <a href="index.html">home</a>
+            <a href="projects.html" aria-current="page">projects</a>
+            <a href="blog.html">blog</a>
+            <a href="contact.html" class="mobile-pill">lets connect</a>
+        </nav>
+    </div>
+
 
     <!-- ====== PROJECTS CONTENT ====== -->
     <main>
         <section class="projects-section">
-            <h2 class="section-title">FEATURED PROJECTS</h2>
+            <h1 class="section-title">FEATURED PROJECTS</h1>
             <div id="featured-grid" class="projects-grid">
                 <!-- injected by JS -->
             </div>
@@ -51,6 +80,7 @@
             <div id="all-projects-grid" class="projects-grid">
                 <!-- injected by JS -->
             </div>
+            <noscript><p class="noscript-note">Branding, graphic design and marketing projects by Brent Feir, a visual designer based in Dubai. Enable JavaScript to browse the full project list, or <a href="contact.html">get in touch</a>.</p></noscript>
         </section>
     </main>
 
@@ -67,8 +97,8 @@
         <p>&copy; 2026 Brent Feir</p>
         <div class="social-links">
             <button class="copy-email-btn" id="copyEmailBtn" data-email="feirbrent@gmail.com">email</button>
-            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank">linkedin</a>
-            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank">instagram</a>
+            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank" rel="noopener">linkedin</a>
+            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank" rel="noopener">instagram</a>
         </div>
     </footer>
     <script>
@@ -129,6 +159,7 @@
         })();
     </script>
     <script src="js/projects.js"></script>
+    <script src="js/nav.js"></script>
 </body>
 
 </html>

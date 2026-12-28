@@ -5,7 +5,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact — Brent Feir</title>
+    <title>Contact — Brent Feir, Visual & Brand Designer in Dubai</title>
+    <meta name="description" content="Connect with Brent Feir, a Dubai-based visual, graphic and brand designer. Reach out for collaborations, internships and design work.">
+    <meta name="author" content="Brent Feir">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://brentfeir.com/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Brent Feir">
+    <meta property="og:title" content="Contact — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta property="og:description" content="Connect with Brent Feir, a Dubai-based visual, graphic and brand designer. Reach out for collaborations, internships and design work.">
+    <meta property="og:url" content="https://brentfeir.com/contact.html">
+    <meta property="og:image" content="https://brentfeir.com/images/about.webp">
+    <meta property="og:image:alt" content="Portrait of Brent Feir">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta name="twitter:description" content="Connect with Brent Feir, a Dubai-based visual, graphic and brand designer. Reach out for collaborations, internships and design work.">
+    <meta name="twitter:image" content="https://brentfeir.com/images/about.webp">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Karma:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
@@ -24,17 +39,31 @@
 
         <div class="site-logo-icon">
             <a href="index.html">
-                <img src="icons/logo-icon.svg" alt="Logo" class="nav-icon-img">
+                <img src="icons/logo-icon.svg" alt="Brent Feir logo" width="24" height="24" class="nav-icon-img">
             </a>
         </div>
 
         <div class="nav-right">
             <a href="contact.html" class="pill-btn">lets connect</a>
         </div>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <img src="icons/hamburger.svg" alt="" width="32" height="32" class="hamburger-icon" id="hamburgerIcon">
+        </button>
     </header>
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav" aria-label="Mobile">
+            <a href="index.html">home</a>
+            <a href="projects.html">projects</a>
+            <a href="blog.html">blog</a>
+            <a href="contact.html" class="mobile-pill" aria-current="page">lets connect</a>
+        </nav>
+    </div>
+
 
     <main class="contact-page">
-        <img class="contact-portrait" src="images/about.webp" alt="Portrait of Brent">
+        <img class="contact-portrait" src="images/about.webp" alt="Portrait of Brent Feir" width="4128" height="6192">
 
         <section class="contact-content">
             <h1 class="contact-title">Connect with me</h1>
@@ -43,16 +72,16 @@
             </p>
 
             <div class="contact-links">
-                <a href="https://www.linkedin.com/in/brent-feir/" target="_blank" aria-label="LinkedIn">
-                    <img src="icons/LIIcon.svg" alt="LinkedIn">
+                <a href="https://www.linkedin.com/in/brent-feir/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <img src="icons/LIIcon.svg" alt="" width="47" height="47">
                 </a>
 
-                <a href="https://www.instagram.com/creativelyby.brent/" target="_blank" aria-label="Instagram">
-                    <img src="icons/IGIcon.svg" alt="Instagram">
+                <a href="https://www.instagram.com/creativelyby.brent/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <img src="icons/IGIcon.svg" alt="" width="47" height="47">
                 </a>
 
                 <button class="contact-email-btn" id="contact-email-btn" type="button" aria-label="Copy email address">
-                    <img src="icons/EMIcon.svg" alt="Email">
+                    <img src="icons/EMIcon.svg" alt="" width="47" height="36">
                 </button>
 
                 <span class="contact-email-feedback" id="contact-email-feedback" aria-live="polite"></span>
@@ -73,8 +102,8 @@
         <p>&copy; 2026 Brent Feir</p>
         <div class="social-links">
             <button class="copy-email-btn" id="copyEmailBtn" data-email="feirbrent@gmail.com">email</button>
-            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank">linkedin</a>
-            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank">instagram</a>
+            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank" rel="noopener">linkedin</a>
+            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank" rel="noopener">instagram</a>
         </div>
     </footer>
 
@@ -154,6 +183,7 @@
         })();
     </script>
 
+    <script src="js/nav.js"></script>
 </body>
 
 </html>
