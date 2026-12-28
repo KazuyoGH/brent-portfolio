@@ -5,7 +5,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog — Brent Feir</title>
+    <title>Blog — Brent Feir, Visual & Brand Designer in Dubai</title>
+    <meta name="description" content="Notes and updates on design, branding and creative work by Brent Feir, a visual and graphic designer based in Dubai, UAE.">
+    <meta name="author" content="Brent Feir">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://brentfeir.com/blog.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Brent Feir">
+    <meta property="og:title" content="Blog — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta property="og:description" content="Notes and updates on design, branding and creative work by Brent Feir, a visual and graphic designer based in Dubai, UAE.">
+    <meta property="og:url" content="https://brentfeir.com/blog.html">
+    <meta property="og:image" content="https://brentfeir.com/images/about.webp">
+    <meta property="og:image:alt" content="Portrait of Brent Feir">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blog — Brent Feir, Visual & Brand Designer in Dubai">
+    <meta name="twitter:description" content="Notes and updates on design, branding and creative work by Brent Feir, a visual and graphic designer based in Dubai, UAE.">
+    <meta name="twitter:image" content="https://brentfeir.com/images/about.webp">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Karma:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
@@ -19,23 +34,38 @@
         <nav class="nav-left">
             <a href="index.html">home</a>
             <a href="projects.html">projects</a>
-            <a href="blog.html" class="active">blog</a>
+            <a href="blog.html" class="active" aria-current="page">blog</a>
         </nav>
 
         <div class="site-logo-icon">
             <a href="index.html">
-                <img src="icons/logo-icon.svg" alt="Logo" class="nav-icon-img">
+                <img src="icons/logo-icon.svg" alt="Brent Feir logo" width="24" height="24" class="nav-icon-img">
             </a>
         </div>
 
         <div class="nav-right">
             <a href="contact.html" class="pill-btn">lets connect</a>
         </div>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <img src="icons/hamburger.svg" alt="" width="32" height="32" class="hamburger-icon" id="hamburgerIcon">
+        </button>
     </header>
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav" aria-label="Mobile">
+            <a href="index.html">home</a>
+            <a href="projects.html">projects</a>
+            <a href="blog.html" aria-current="page">blog</a>
+            <a href="contact.html" class="mobile-pill">lets connect</a>
+        </nav>
+    </div>
+
 
     <main class="blog-section">
         <h1 class="section-title">RECENT BLOG POSTS</h1>
         <div id="blog-list" class="blog-list"></div>
+        <noscript><p class="noscript-note">Blog posts on design and branding by Brent Feir. Enable JavaScript to read them, or <a href="contact.html">get in touch</a>.</p></noscript>
     </main>
 
     <script src="js/blog.js"></script>
@@ -53,8 +83,8 @@
         <p>&copy; 2026 Brent Feir</p>
         <div class="social-links">
             <button class="copy-email-btn" id="copyEmailBtn" data-email="feirbrent@gmail.com">email</button>
-            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank">linkedin</a>
-            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank">instagram</a>
+            <a href="https://www.linkedin.com/in/brent-feir/" target="_blank" rel="noopener">linkedin</a>
+            <a href="https://www.instagram.com/creativelyby.brent/" target="_blank" rel="noopener">instagram</a>
         </div>
     </footer>
 
@@ -117,6 +147,7 @@
         })();
     </script>
 
+    <script src="js/nav.js"></script>
 </body>
 
 </html>

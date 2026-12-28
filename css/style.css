@@ -1225,3 +1225,178 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* ── Mobile compatibility fixes (2026-12-28) ──
+   Appended last so these win over the older stacked-header rules above. */
+html {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+.noscript-note {
+    font-family: 'Karma', serif;
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 1rem;
+}
+
+.noscript-note a {
+    color: var(--text-primary);
+}
+
+/* Tablet: keep the one-row header instead of stacking it */
+@media (max-width: 900px) {
+    .site-header {
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        flex-direction: row;
+        gap: 0;
+        text-align: left;
+    }
+
+    .nav-left {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 1.25rem;
+    }
+
+    .nav-right {
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header: logo left, hamburger right, one row */
+    .site-header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        /* Above the mobile-menu overlay (z-index 1000) so the
+           hamburger stays visible/tappable to close it */
+        z-index: 1001;
+    }
+
+    .site-header .site-logo-icon {
+        margin: 0;
+    }
+
+    .site-logo-icon a {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        margin-left: auto;
+    }
+
+    .mobile-nav a {
+        padding: 0.75rem 1.5rem;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .mobile-pill {
+        min-height: 44px;
+        justify-content: center;
+    }
+
+    /* Hero: title and subtitle ring must fit small screens */
+    .hero {
+        height: 80svh;
+        min-height: 420px;
+        margin-top: 0;
+    }
+
+    .display-title,
+    .display-title::before {
+        font-size: clamp(4.5rem, 22vw, 8rem);
+    }
+
+    .hero-subtitle-ring {
+        width: min(450px, 92vw);
+    }
+
+    .subtitle-item {
+        font-size: 1.15rem;
+    }
+
+    /* Sections: 4rem side padding is too much on mobile */
+    .who-am-i,
+    .projects-section {
+        padding: 3rem 1.25rem;
+        margin: 1.5rem 0;
+    }
+
+    .who-content-col .section-title,
+    .projects-header .section-title {
+        font-size: clamp(3.5rem, 16vw, 6rem);
+    }
+
+    .section-title {
+        font-size: clamp(2.75rem, 13vw, 4rem);
+    }
+
+    .about-bio {
+        max-width: 100%;
+    }
+
+    .segmented-switch {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .switch-btn {
+        padding: 0.6rem 0.9rem;
+        font-size: 0.85rem;
+        min-height: 44px;
+    }
+
+    .portrait-img {
+        height: 380px;
+    }
+
+    .blog-section,
+    .blog-post-content {
+        width: calc(100% - 32px);
+    }
+
+    .project-detail-description {
+        padding: 0 4vw;
+    }
+
+    /* Footer: wrap instead of squeezing, bigger tap targets */
+    .site-footer {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 2rem 4vw;
+    }
+
+    .social-links {
+        gap: 1.25rem;
+        flex-wrap: wrap;
+    }
+
+    .social-links a,
+    .copy-email-btn {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.5rem 0.25rem;
+    }
+
+    .tag-switch {
+        min-height: 44px;
+    }
+}
