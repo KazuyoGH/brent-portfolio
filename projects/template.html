@@ -22,8 +22,9 @@
     <meta name="twitter:description" content="A branding and graphic design project by Brent Feir, a visual and brand designer based in Dubai, UAE.">
     <meta name="twitter:image" content="https://brentfeir.com/images/about.webp">
     <link rel="stylesheet" href="../css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Karma:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karma:wght@400;500;600;700&family=Six+Caps&display=swap" rel="stylesheet">
     <link rel="icon" href="../icons/favicon.ico" type="image/x-icon">
 </head>
 
@@ -71,6 +72,7 @@
     <div class="project-detail-description" id="proj-desc"></div>
 
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
     <script>
         async function loadSingleProject() {
             const params = new URLSearchParams(window.location.search);
@@ -117,7 +119,7 @@
                     if (!block) return '';
                     if (block.endsWith('.png') || block.endsWith('.jpg') || block.endsWith('.jpeg') || block.endsWith('.webp')) {
                         const cleanPath = block.replace(/^(\.\/|\/)/, '');
-                        return `<div class="project-inline-img-wrap"><img src="../${cleanPath}" alt="Project Detail Image"></div>`;
+                        return `<div class="project-inline-img-wrap"><img src="../${cleanPath}" alt="Project Detail Image" loading="lazy" decoding="async"></div>`;
                     }
 
                     return `<p>${block}</p>`;
